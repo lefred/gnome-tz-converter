@@ -1,0 +1,43 @@
+.tzc-panel-label {
+  font-weight: 700;
+}
+
+.tzc-title-item,
+.tzc-input-item,
+.tzc-status-item,
+.tzc-result-item {
+  padding-left: 14px;
+  padding-right: 14px;
+}
+
+.tzc-title {
+  font-weight: 700;
+  font-size: 1.05em;
+}
+
+.tzc-entry {
+  min-width: 320px;
+}
+
+.tzc-status {
+  color: #9a9a9a;
+  font-size: 0.9em;
+}
+
+.tzc-result-box {
+  spacing: 2px;
+}
+
+.tzc-result-name {
+  font-weight: 600;
+}
+
+.tzc-result-zone {
+  color: #9a9a9a;
+  font-size: 0.85em;
+}
+
+.tzc-result-time {
+  font-feature-settings: "tnum";
+  font-weight: 600;
+}

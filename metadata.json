@@ -1,0 +1,8 @@
+{
+  "uuid": "tz-converter@local",
+  "name": "World Clock Time Converter",
+  "author": "lefred with codex",
+  "description": "Convert an entered time between the time zones configured in GNOME World Clocks.",
+  "shell-version": ["45", "46", "47", "48", "49"],
+  "url": "https://extensions.gnome.org/"
+}
